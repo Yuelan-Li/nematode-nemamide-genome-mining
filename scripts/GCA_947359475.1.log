@@ -1,0 +1,99 @@
++ task_id=GCA_947359475.1_20250831
++ type=1
++ acc_no=GCA_947359475.1
++ fna_file_path=
++ seq=
++ augustus_model=pan_nematode_v2
++ pred_flank=1000
++ evmab_augustus=5
++ evmab_genemark=2
++ genome_fna=
++ genome_name=
++ dirname /wormg/20250829-nemamide_project/src/annotation/main.sh
++ cd /wormg/20250829-nemamide_project/src/annotation
++ pwd
++ code_dir=/wormg/20250829-nemamide_project/src/annotation
++ main_log=
++ init
++ . /wormg/20250829-nemamide_project/src/annotation/common.sh
++ echo common.sh running
+common.sh running
++ FNA_DIR=/wormg/0_input/ncbi_database_fna_file
++ SOFTMASKED_DIR=/wormg/2_repeatmasker/softmasked_fna
++ GENEMARK_ROOT=/wormg/4_maker/6_annotation/1_genemark
++ TASK_DIR=/wormg/20250829-nemamide_project/data
++ REPEAT_LIB=/wormg/20250829-nemamide_project/resources/repeat_lib/combined_dfam_nematode.lib
++ BUSCO_LIB=/wormg/20250829-nemamide_project/resources/busco_lib/nematoda_odb10
++ GENOME_NAME_MAP=/wormg/20250829-nemamide_project/resources/genome_name_map.txt
++ NRPS_MODEL=/wormg/20250829-nemamide_project/src/models/nrps_model.hmm
++ PKS_MODEL=/wormg/20250829-nemamide_project/src/models/pks_model.hmm
++ PFAMA=/wormg/20250829-nemamide_project/src/models/hmmer-3.4/Pfam-A.hmm
++ proteinID2species=/wormg/20250829-nemamide_project/resources/proteinID2species.txt
++ proteinID2genus=/wormg/20250829-nemamide_project/resources/proteinID2genus.txt
++ file_server_user=remoteuser
++ file_server_host=192.168.1.100
++ file_server_passwd=mypassword
++ datasets=/home/soft/datasets
++ RepeatMasker=/home/soft/repeat-annotation/RepeatMasker/RepeatMasker
++ gmes_petap=/home/soft/GeneMark-ETP/bin/gmes/gmes_petap.pl
++ maker=/home/soft/maker-3.01.04/maker/bin/maker
++ gmhmme3=/home/soft/GeneMark-ETP/bin/gmes/gmhmme3
++ evm=/home/miniconda3/envs/evidencemodeler/bin/EvmUtils/evidence_modeler.pl
++ gff3_merge=/home/soft/maker-3.01.04/maker/bin/gff3_merge
++ fasta_merge=/home/soft/maker-3.01.04/maker/bin/fasta_merge
++ interproscan=/home/soft/interproscan/interproscan-5.72-103.0/interproscan.sh
++ export PATH=/home/soft/GeneMark-ETP/tools:/home/soft/GeneMark-ETP/bin:/home/soft/BRAKER/scripts:/home/soft/maker-3.01.04/maker/bin:/home/soft/repeat-annotation/RepeatMasker:/home/soft/SNAP-master/bin:/home/soft/exonerate-2.2.0-x86_64/bin:/home/soft/ncbi-blast-2.16.0+/bin:/home/soft/Augustus/bin:/home/soft/Augustus/scripts:/home/miniconda3/bin:/home/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/soft/jdk-11.0.7/bin:/home/soft/GeneMark-ETP/bin:/home/soft/ProtHint/bin:/home/soft/TSEBRA/bin:/home/soft/spaln/bin:/home/soft/GUSHR:/home/soft/repeat-annotation/ussctools:/home/soft/MakeHub:/home/soft/sratoolkit.3.2.0-ubuntu64/bin:/home/soft/g09/bsd:/home/soft/g09/local:/home/soft/g09/extras:/home/soft/g09:/home/soft/crest:/home/soft/xtb-dist/bin:/home/soft/hmmer-3.4/bin:/home/soft/hmmer-3.4/bin
++ . /home/miniconda3/bin/activate
++ corrected_interpro_domains=/wormg/20250829-nemamide_project/src/annotation/corrected_interpro_domains.py
++ merge_interpro_domains=/wormg/20250829-nemamide_project/src/annotation/merged_interpro_domains.py
++ strip_interpro_file=/wormg/20250829-nemamide_project/src/annotation/strip_merged_for_plot.py
++ plot_interpro_domains=/wormg/20250829-nemamide_project/src/annotation/plot_interpro_domains_1_species.R
++ extract_and_plot_gene_domain=/wormg/20250829-nemamide_project/src/annotation/extract_and_plot_gene_domain.py
++ extract_classified_A_domains=/wormg/20250829-nemamide_project/src/annotation/extract_classified_A_domains.py
++ extract_classified_C_domains=/wormg/20250829-nemamide_project/src/annotation/extract_classified_C_domains.py
++ extract_classified_KS_domains=/wormg/20250829-nemamide_project/src/annotation/extract_classified_KS_domains.py
++ cd /wormg/20250829-nemamide_project/data
++ mkdir -p GCA_947359475.1_20250831
++ cd GCA_947359475.1_20250831
++ pwd
++ main_log=/wormg/20250829-nemamide_project/data/GCA_947359475.1_20250831/main.log
++ date +%F %T
++ echo init finished 2025-09-01 00:08:51
++ [ 1 = 1 ]
++ handle_acc
++ find /wormg/0_input/ncbi_database_fna_file -maxdepth 1 -type f -name GCA_947359475.1*
++ wc -l
++ fna_file_count=1
++ [ 1 -eq 0 ]
++ [ 1 -eq 1 ]
++ find /wormg/0_input/ncbi_database_fna_file -maxdepth 1 -type f -name GCA_947359475.1*
++ head -n 1
++ genome_fna=/wormg/0_input/ncbi_database_fna_file/GCA_947359475.1_nxHelBake1.1_genomic.fna
++ basename /wormg/0_input/ncbi_database_fna_file/GCA_947359475.1_nxHelBake1.1_genomic.fna
++ genome_fna=GCA_947359475.1_nxHelBake1.1_genomic.fna
++ genome_name=GCA_947359475.1_nxHelBake1.1_genomic
++ mkdir -p ./GCA_947359475.1_nxHelBake1.1_genomic/fna
++ [ ! -f ./GCA_947359475.1_nxHelBake1.1_genomic/fna/GCA_947359475.1_nxHelBake1.1_genomic.fna ]
++ cp /wormg/0_input/ncbi_database_fna_file/GCA_947359475.1_nxHelBake1.1_genomic.fna ./GCA_947359475.1_nxHelBake1.1_genomic/fna
++ echo get genome_name: GCA_947359475.1_nxHelBake1.1_genomic
++ cd GCA_947359475.1_nxHelBake1.1_genomic
++ mkdir -p repeatmasker
++ mkdir -p genemark
++ mkdir -p busco
++ mkdir -p maker
++ mkdir -p logs
++ mkdir -p result
++ cd repeatmasker
++ [ ! -f ./GCA_947359475.1_nxHelBake1.1_genomic.fna.masked ]
++ [ -f /wormg/2_repeatmasker/softmasked_fna/GCA_947359475.1_nxHelBake1.1_genomic/GCA_947359475.1_nxHelBake1.1_genomic.fna.masked ]
++ cp /wormg/2_repeatmasker/softmasked_fna/GCA_947359475.1_nxHelBake1.1_genomic/GCA_947359475.1_nxHelBake1.1_genomic.fna.masked ./
++ cd ..
++ echo repeatmasker finished
++ cd genemark
++ [ ! -f ./gmhmm.mod ]
++ [ -f /wormg/4_maker/6_annotation/1_genemark/GCA_947359475.1_nxHelBake1.1_genomic/gmhmm.mod ]
++ cp /wormg/4_maker/6_annotation/1_genemark/GCA_947359475.1_nxHelBake1.1_genomic/gmhmm.mod ./
++ cd ..
++ echo genemark finished
++ cd maker
++ sh -x /wormg/20250829-nemamide_project/src/annotation/run_annotation.sh GCA_947359475.1_20250831 GCA_947359475.1_nxHelBake1.1_genomic pan_nematode_v2 1000 5 2

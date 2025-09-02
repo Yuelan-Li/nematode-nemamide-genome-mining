@@ -1,0 +1,56 @@
+
+cat \
+caenorhabditis_elegans.PRJNA13758.WBPS19.genomic_softmasked.fa \
+onchocerca_volvulus.PRJEB513.WBPS19.genomic_softmasked.fa \
+brugia_malayi.PRJNA10729.WBPS19.genomic_softmasked.fa \
+wuchereria_bancrofti.PRJEB536.WBPS19.genomic_softmasked.fa \
+loa_loa.PRJNA37757.WBPS19.genomic_softmasked.fa \
+cercopithifilaria_johnstoni.PRJEB47283.WBPS19.genomic_softmasked.fa \
+nippostrongylus_brasiliensis.PRJNA994163.WBPS19.genomic_softmasked.fa \
+ancylostoma_ceylanicum.PRJNA231479.WBPS19.genomic_softmasked.fa \
+necator_americanus.PRJNA1007425.WBPS19.genomic_softmasked.fa \
+oscheius_tipulae.PRJNA644888.WBPS19.genomic_softmasked.fa \
+litomosoides_sigmodontis.PRJEB3075.WBPS19.genomic_softmasked.fa \
+> genome_softmasked.fa
+
+cat \
+caenorhabditis_elegans.PRJNA13758.WBPS19.annotations.gff3 \
+onchocerca_volvulus.PRJEB513.WBPS19.annotations.gff3 \
+brugia_malayi.PRJNA10729.WBPS19.annotations.gff3 \
+wuchereria_bancrofti.PRJEB536.WBPS19.annotations.gff3 \
+loa_loa.PRJNA37757.WBPS19.annotations.gff3 \
+cercopithifilaria_johnstoni.PRJEB47283.WBPS19.annotations.gff3 \
+nippostrongylus_brasiliensis.PRJNA994163.WBPS19.annotations.gff3 \
+ancylostoma_ceylanicum.PRJNA231479.WBPS19.annotations.gff3 \
+necator_americanus.PRJNA1007425.WBPS19.annotations.gff3 \
+oscheius_tipulae.PRJNA644888.WBPS19.annotations.gff3 \
+litomosoides_sigmodontis.PRJEB3075.WBPS19.annotations.gff3 \
+> maker_11.gff
+
+cat \
+caenorhabditis_elegans.PRJNA13758.WBPS19.protein.fa \
+onchocerca_volvulus.PRJEB513.WBPS19.protein.fa \
+brugia_malayi.PRJNA10729.WBPS19.protein.fa \
+wuchereria_bancrofti.PRJEB536.WBPS19.protein.fa \
+loa_loa.PRJNA37757.WBPS19.protein.fa \
+cercopithifilaria_johnstoni.PRJEB47283.WBPS19.protein.fa \
+nippostrongylus_brasiliensis.PRJNA994163.WBPS19.protein.fa \
+ancylostoma_ceylanicum.PRJNA231479.WBPS19.protein.fa \
+necator_americanus.PRJNA1007425.WBPS19.protein.fa \
+oscheius_tipulae.PRJNA644888.WBPS19.protein.fa \
+litomosoides_sigmodontis.PRJEB3075.WBPS19.protein.fa \
+> maker_11.proteins.fasta
+
+cat \
+caenorhabditis_elegans.PRJNA13758.WBPS19.mRNA_transcripts.fa \
+onchocerca_volvulus.PRJEB513.WBPS19.mRNA_transcripts.fa \
+brugia_malayi.PRJNA10729.WBPS19.mRNA_transcripts.fa \
+wuchereria_bancrofti.PRJEB536.WBPS19.mRNA_transcripts.fa \
+loa_loa.PRJNA37757.WBPS19.mRNA_transcripts.fa \
+cercopithifilaria_johnstoni.PRJEB47283.WBPS19.mRNA_transcripts.fa \
+nippostrongylus_brasiliensis.PRJNA994163.WBPS19.mRNA_transcripts.fa \
+ancylostoma_ceylanicum.PRJNA231479.WBPS19.mRNA_transcripts.fa \
+necator_americanus.PRJNA1007425.WBPS19.mRNA_transcripts.fa \
+oscheius_tipulae.PRJNA644888.WBPS19.mRNA_transcripts.fa \
+litomosoides_sigmodontis.PRJEB3075.WBPS19.mRNA_transcripts.fa \
+> maker_11.transcripts.fasta
