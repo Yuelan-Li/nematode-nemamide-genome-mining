@@ -6,7 +6,7 @@
 ## Workflow
 
 <p align="center">
-  <img src="docs/2_augustus_model_training.png" alt="Workflow for building the nemamide-optimized Augustus model" width="500">
+  <img src="../../docs/2_augustus_model_training.png" alt="Workflow for building the nemamide-optimized Augustus model" width="500">
 </p>
 
 **Figure:** Overview of building the nemamide-optimized Augustus model.
