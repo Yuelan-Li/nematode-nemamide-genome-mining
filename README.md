@@ -7,7 +7,7 @@ Genome mining of nemamide PKS/NRPS across nematodes using a reproducible **Repea
 ## Workflow
 
 <p align="center">
-  <img src="docs/1_genome_mining_overview.svg" alt="Workflow for nematode genome annotation and nemamide mining" width="500">
+  <img src="docs/1_genome_mining_overview.png" alt="Workflow for nematode genome annotation and nemamide mining" width="500">
 </p>
 
 **Figure:** Overall workflow for nematode genome annotation and nemamide gene discovery.
