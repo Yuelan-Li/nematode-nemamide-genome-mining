@@ -1,0 +1,12 @@
+data/*
+!data/.gitkeep
+
+results/*
+!results/.gitkeep
+
+resources/busco_lib/*
+!resources/busco_lib/.gitkeep
+
+resources/repeat_lib/*
+!resources/repeat_lib/.gitkeep
+
