@@ -1,0 +1,23 @@
+# ===== Paths =====
+DATA_DIR: "data"
+RESULTS_DIR: "results"
+PAPER_DIR: "paper"
+PAPER_DATA_DIR: "paper/paper_data"
+R_FIG_DIR: "paper/R_figure"
+FINAL_FIG_DIR: "paper/final_figure"
+
+# ===== Rendering Defaults =====
+THEME_BASE_SIZE: 10
+DEFAULT_DPI: 300
+FONT_FAMILY: ""
+EXPORT_EXTS: ["svg", "pdf"]
+SEED: 1720023544
+
+# ===== File Naming =====
+FIGNAME_PREFIX: ""
+FIGNAME_SUFFIX: "{TIMESTAMP}"
+
+# ===== Sanity Checks =====
+CHECK_REQUIRED_COLUMNS: true
+STOP_ON_MISSING_INPUT: true
+
