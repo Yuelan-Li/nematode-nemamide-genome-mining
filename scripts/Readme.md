@@ -184,7 +184,7 @@ conda deactivate; conda activate iqtree
 nohup iqtree -s C_aligned_clustalo.fasta     -m MFP -bb 1000 -nt AUTO > iqtree_C-clusto.log 2>&1 &
 nohup iqtree -s C_aligned_trimal_auto.fasta  -m MFP -bb 1000 -nt AUTO > iqtree_C-clusto_trimal.log 2>&1 &
 
-Rscript ./scripts/plotting/fig_C_tree.R   ./results/4_C_domain/C_aligned_trimal_auto.fasta.treefile   ./results/4_C_domain/C_domains_classified.ID2genus.txt   Fig_8_C_domain_tree
+HOME=/home/lyl R_LIBS_USER=/home/lyl/R/x86_64-pc-linux-gnu-library/4.4 Rscript ./scripts/plotting/fig_C_tree.R ./results/4_C_domain/C_aligned_trimal_auto_good_group.fasta.treefile ./results/4_C_domain/C_domains_classified.ID2genus.txt C_domain_tree --size 2
 ```
 
 #### (2) A domain
