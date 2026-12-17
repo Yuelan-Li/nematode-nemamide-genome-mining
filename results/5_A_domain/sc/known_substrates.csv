@@ -1,0 +1,11 @@
+Full_ID,Species,Genus,Label,235,236,239,278,299,301,322,330,331,517
+PKS_genemark-BX284606.5-processed-gene-54.3-mRNA-1_A1_7002-7448_IPR048005,Caenorhabditis_elegans,Caenorhabditis,Cel-A1,D,V,S,F,T,G,I,I,W,K
+NRPS_augustus-BX284603.4-processed-gene-115.28-mRNA-1_A2_764-1188_IPR000873,Caenorhabditis_elegans,Caenorhabditis,Cel-beta_ala,D,I,A,Y,Q,G,E,V,Y,K
+NRPS_augustus-BX284603.4-processed-gene-115.28-mRNA-1_A4_2100-2583_IPR000873,Caenorhabditis_elegans,Caenorhabditis,Cel-A4_Asn,D,N,L,L,V,G,N,A,F,K
+PKS_KAK0406687.1.mRNA_A1_6927-7264_IPR000873,Steinernema_hermaphroditum,Steinernema,She-A1,D,V,F,F,Y,G,I,I,W,K
+NRPS_maker-CM059625.1-exonerate_protein2genome-gene-39.40-mRNA-1_A2_669-1106_IPR000873,Steinernema_hermaphroditum,Steinernema,She-beta_ala,D,I,A,Y,Q,G,Q,V,Y,K
+NRPS_maker-CM059625.1-exonerate_protein2genome-gene-39.40-mRNA-1_A3_1669-2090_IPR000873,Steinernema_hermaphroditum,Steinernema,She-A3_Asn,D,A,A,H,S,G,V,I,L,K
+NRPS_maker-CM059625.1-exonerate_protein2genome-gene-39.40-mRNA-1_A4_2599-3100_IPR000873,Steinernema_hermaphroditum,Steinernema,She-A4_Asn,D,N,L,L,I,G,N,A,Y,K
+PKS_augustus-CM026575.1-processed-gene-325.17-mRNA-1_A1_7502-7973_IPR000873,Pristionchus_pacificus,Pristionchus,Ppa_A1,D,V,F,F,I,G,I,I,W,K
+NRPS_genemark-CM026578.1-processed-gene-207.27-mRNA-1_A2_482-1022_IPR000873,Pristionchus_pacificus,Pristionchus,Ppa-BAIBA,D,I,C,F,L,T,L,I,N,K
+NRPS_genemark-CM026578.1-processed-gene-207.27-mRNA-1_A4_2493-2960_IPR000873,Pristionchus_pacificus,Pristionchus,Ppa-A4_Asn,D,N,L,L,C,G,V,T,Y,K
